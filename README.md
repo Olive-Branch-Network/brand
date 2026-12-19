@@ -18,6 +18,10 @@ https://assets.olivebranch.network/<file name>
 
 File names are permanent. If the logo changes, the files are replaced in place, so existing links keep working.
 
+## Using the logos
+
+You may use these files, unmodified, to refer to Olive Branch Network or the OBN token. All other rights are reserved; see [LICENSE](LICENSE).
+
 ## About
 
 - Website: https://www.olivebranch.network
